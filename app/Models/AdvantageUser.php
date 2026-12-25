@@ -13,10 +13,9 @@ class AdvantageUser extends Model
 
     public $table = 'advantage_user';
 
-    protected $dates = [
-        'updated_at',
-        'created_at',
-        'deleted_at',
+    protected $casts = [
+        'updated_at' => 'datetime',
+        'created_at' => 'datetime',
     ];
 
     protected $fillable = [
