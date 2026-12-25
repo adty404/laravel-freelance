@@ -28,12 +28,6 @@ class User extends Authenticatable
      */
     use SoftDeletes;
 
-    protected $dates = [
-        'updated_at',
-        'created_at',
-        'deleted_at',
-        'email_verified_at'
-    ];
     
     protected $fillable = [
         'name', 'email', 'password',
@@ -57,6 +51,9 @@ class User extends Authenticatable
      * @var array
      */
     protected $casts = [
+        'updated_at' => 'datetime',
+        'created_at' => 'datetime',
+        'email_verified_at' => 'datetime',
         'email_verified_at' => 'datetime',
     ];
 
